@@ -1,0 +1,24 @@
+{
+  "name": "cine-pulse-backend",
+  "version": "1.0.0",
+  "description": "Node.js API backend for the Cine Pulse movie analytics dashboard.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "keywords": [
+    "cine-pulse",
+    "nodejs",
+    "express",
+    "movies"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.1"
+  },
+  "devDependencies": {}
+}

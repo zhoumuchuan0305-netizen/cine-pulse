@@ -98,7 +98,9 @@ export default function RelationshipLab() {
       event.subject.fy = null;
     }
 
-    return () => simulation.stop();
+    return () => {
+      simulation.stop();
+    };
   }, []);
 
   return (
